@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\SUS\Desktop\LLS\canbac2\simulation\qsim
+vcanbac2
+Z1 IX;3d<@J7Enoo@o:JT15GO0
+Z2 VFh<GP;^:2>Ua1YIL1E74H1
+Z3 dC:\Users\SUS\Desktop\LLS\canbac2\simulation\qsim
+Z4 w1734746681
+Z5 8canbac2.vo
+Z6 Fcanbac2.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|canbac2.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 O]GFXCYYR4B1lVReXa0cV2
+!s85 0
+Z11 !s108 1734746681.784000
+Z12 !s107 canbac2.vo|
+!s101 -O0
+vcanbac2_vlg_check_tst
+!i10b 1
+!s100 4jPH4C1OFZ85HlSLg<aWQ3
+ITf=`jM;UI9EhhN7@STiH82
+VWT_YBX`GG0XEUiLPS;Umf3
+R3
+Z13 w1734746680
+Z14 8canbac2.vt
+Z15 Fcanbac2.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z16 !s108 1734746681.837000
+Z17 !s107 canbac2.vt|
+Z18 !s90 -work|work|canbac2.vt|
+!s101 -O0
+R9
+vcanbac2_vlg_sample_tst
+!i10b 1
+Z19 !s100 P1?E5chm1PgDfB<jZG6zG0
+Z20 IM[9HneP34@gbUaZ3WRI]U3
+Z21 V1BaFd;43kM2FgS`d:g8@50
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R9
+vcanbac2_vlg_vec_tst
+!i10b 1
+!s100 JL?>JUHoBQS1NLGaNfJb<3
+IG?YIhJ>lZ@[oFo>i?bBRM3
+Z22 V:Ng7eOBNCg>MVV43Z5P?j2
+R3
+R13
+R14
+R15
+L0 207
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R9

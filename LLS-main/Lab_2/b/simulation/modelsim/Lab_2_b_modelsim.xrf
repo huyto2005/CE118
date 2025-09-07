@@ -1,0 +1,11 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/SUS/Desktop/LLS/Lab_2/b/Lab_2_b.bdf
+source_file = 1, C:/Users/SUS/Desktop/LLS/Lab_2/b/Waveform.vwf
+source_file = 1, C:/Users/SUS/Desktop/LLS/Lab_2/b/db/Lab_2_b.cbx.xml
+design_name = Lab_2_b
+instance = comp, \CLK~input , CLK~input, Lab_2_b, 1
+instance = comp, \Y~output , Y~output, Lab_2_b, 1
+instance = comp, \X~input , X~input, Lab_2_b, 1
+instance = comp, \inst9~0 , inst9~0, Lab_2_b, 1
+instance = comp, \inst6~0 , inst6~0, Lab_2_b, 1
+instance = comp, \inst13~0 , inst13~0, Lab_2_b, 1

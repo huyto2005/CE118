@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\SUS\Desktop\LLS\Lab_3_extra\simulation\qsim
+vMULTI
+Z1 !s100 YGi;A=QEDiInC9obiK@Z:2
+Z2 IKHhef5kfTn[T;YN]8]:AM3
+Z3 VWi;gb>Z`odZM;A7:YB@P_3
+Z4 dC:\Users\SUS\Desktop\LLS\Lab_3_extra\simulation\qsim
+Z5 w1731981317
+Z6 8MULTI.vo
+Z7 FMULTI.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|MULTI.vo|
+Z10 o-work work -O0
+Z11 n@m@u@l@t@i
+!i10b 1
+!s85 0
+Z12 !s108 1731981318.602000
+Z13 !s107 MULTI.vo|
+!s101 -O0
+vMULTI_vlg_check_tst
+!i10b 1
+Z14 !s100 hbFk<^^A74OEILF<eK@ig0
+Z15 Ig1FlE`HH6P0XOeah8MIQX3
+Z16 V5QBP5WONn`cSYXOLS7O>o2
+R4
+R5
+Z17 8MULTI.vt
+Z18 FMULTI.vt
+L0 63
+R8
+r1
+!s85 0
+31
+Z19 !s108 1731981318.665000
+Z20 !s107 MULTI.vt|
+Z21 !s90 -work|work|MULTI.vt|
+!s101 -O0
+R10
+Z22 n@m@u@l@t@i_vlg_check_tst
+vMULTI_vlg_sample_tst
+!i10b 1
+Z23 !s100 4TYAzn3QeHe82C5OknNKn1
+Z24 IMPITMLCMYSH8ddj8NI9N;3
+Z25 V5PIOVLNz<3Y6[9z3RKI[D1
+R4
+R5
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+Z26 n@m@u@l@t@i_vlg_sample_tst
+vMULTI_vlg_vec_tst
+!i10b 1
+!s100 ijIbR_>KiJebAWn3iUD@F2
+Im^g59<J8aUfMan`NfgJO?3
+Z27 V<MlDWz3o7gSYUB?LXL=;Z3
+R4
+R5
+R17
+R18
+Z28 L0 310
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+Z29 n@m@u@l@t@i_vlg_vec_tst

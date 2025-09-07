@@ -1,0 +1,28 @@
+# do Lab_1_extra.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module Lab_1_extra
+# 
+# Top level modules:
+# 	Lab_1_extra
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module Lab_1_extra_vlg_sample_tst
+# -- Compiling module Lab_1_extra_vlg_check_tst
+# -- Compiling module Lab_1_extra_vlg_vec_tst
+# 
+# Top level modules:
+# 	Lab_1_extra_vlg_vec_tst
+# vsim -L cycloneiv_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate -c -t 1ps -novopt work.Lab_1_extra_vlg_vec_tst 
+# Loading work.Lab_1_extra_vlg_vec_tst
+# Loading work.Lab_1_extra
+# Loading cycloneiv_ver.cycloneiv_lcell_comb
+# Loading cycloneiv_ver.cycloneiv_io_ibuf
+# Loading cycloneiv_ver.cycloneiv_io_obuf
+# Loading altera_ver.dffeas
+# Loading work.Lab_1_extra_vlg_sample_tst
+# Loading work.Lab_1_extra_vlg_check_tst
+# Loading altera_ver.PRIM_GDFF_LOW
+# Simulation passed !
+# ** Note: $finish    : Lab_1_extra.vt(210)
+#    Time: 1 us  Iteration: 0  Instance: /Lab_1_extra_vlg_vec_tst/tb_out

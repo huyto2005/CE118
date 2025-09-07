@@ -1,0 +1,1068 @@
+|canbac2
+RESULT[0] <= MIN_MAX:inst8.f[0]
+RESULT[1] <= MIN_MAX:inst8.f[1]
+RESULT[2] <= MIN_MAX:inst8.f[2]
+RESULT[3] <= MIN_MAX:inst8.f[3]
+A[0] => ABSOLUTE:inst.I[0]
+A[1] => ABSOLUTE:inst.I[1]
+A[2] => ABSOLUTE:inst.I[2]
+A[3] => ABSOLUTE:inst.I[3]
+B[0] => ABSOLUTE:inst1.I[0]
+B[1] => ABSOLUTE:inst1.I[1]
+B[2] => ABSOLUTE:inst1.I[2]
+B[3] => ABSOLUTE:inst1.I[3]
+
+
+|canbac2|MIN_MAX:inst8
+f[0] <= MUX2_1_4BIT:inst1.f[0]
+f[1] <= MUX2_1_4BIT:inst1.f[1]
+f[2] <= MUX2_1_4BIT:inst1.f[2]
+f[3] <= MUX2_1_4BIT:inst1.f[3]
+A[0] => SUBTRACT:inst.A[0]
+A[0] => MUX2_1_4BIT:inst1.D0[0]
+A[1] => SUBTRACT:inst.A[1]
+A[1] => MUX2_1_4BIT:inst1.D0[1]
+A[2] => SUBTRACT:inst.A[2]
+A[2] => MUX2_1_4BIT:inst1.D0[2]
+A[3] => SUBTRACT:inst.A[3]
+A[3] => MUX2_1_4BIT:inst1.D0[3]
+B[0] => SUBTRACT:inst.B[0]
+B[0] => MUX2_1_4BIT:inst1.D1[0]
+B[1] => SUBTRACT:inst.B[1]
+B[1] => MUX2_1_4BIT:inst1.D1[1]
+B[2] => SUBTRACT:inst.B[2]
+B[2] => MUX2_1_4BIT:inst1.D1[2]
+B[3] => SUBTRACT:inst.B[3]
+B[3] => MUX2_1_4BIT:inst1.D1[3]
+MIN_MAX_CONTROL => inst2.IN1
+
+
+|canbac2|MIN_MAX:inst8|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|canbac2|MIN_MAX:inst8|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst8|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst8|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst8|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst8|SUBTRACT:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|MIN_MAX:inst8|SUBTRACT:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst8|SUBTRACT:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst8|SUBTRACT:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst8|SUBTRACT:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst2
+f[0] <= MUX2_1_4BIT:inst1.f[0]
+f[1] <= MUX2_1_4BIT:inst1.f[1]
+f[2] <= MUX2_1_4BIT:inst1.f[2]
+f[3] <= MUX2_1_4BIT:inst1.f[3]
+A[0] => SUBTRACT:inst.A[0]
+A[0] => MUX2_1_4BIT:inst1.D0[0]
+A[1] => SUBTRACT:inst.A[1]
+A[1] => MUX2_1_4BIT:inst1.D0[1]
+A[2] => SUBTRACT:inst.A[2]
+A[2] => MUX2_1_4BIT:inst1.D0[2]
+A[3] => SUBTRACT:inst.A[3]
+A[3] => MUX2_1_4BIT:inst1.D0[3]
+B[0] => SUBTRACT:inst.B[0]
+B[0] => MUX2_1_4BIT:inst1.D1[0]
+B[1] => SUBTRACT:inst.B[1]
+B[1] => MUX2_1_4BIT:inst1.D1[1]
+B[2] => SUBTRACT:inst.B[2]
+B[2] => MUX2_1_4BIT:inst1.D1[2]
+B[3] => SUBTRACT:inst.B[3]
+B[3] => MUX2_1_4BIT:inst1.D1[3]
+MIN_MAX_CONTROL => inst2.IN1
+
+
+|canbac2|MIN_MAX:inst2|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|canbac2|MIN_MAX:inst2|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst2|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst2|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst2|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst2|SUBTRACT:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|MIN_MAX:inst2|SUBTRACT:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst2|SUBTRACT:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst2|SUBTRACT:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst2|SUBTRACT:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst
+f[0] <= MUX2_1_4BIT:inst1.f[0]
+f[1] <= MUX2_1_4BIT:inst1.f[1]
+f[2] <= MUX2_1_4BIT:inst1.f[2]
+f[3] <= MUX2_1_4BIT:inst1.f[3]
+I[0] => MUX2_1_4BIT:inst1.D0[0]
+I[0] => SUBTRACT:inst.B[0]
+I[1] => MUX2_1_4BIT:inst1.D0[1]
+I[1] => SUBTRACT:inst.B[1]
+I[2] => MUX2_1_4BIT:inst1.D0[2]
+I[2] => SUBTRACT:inst.B[2]
+I[3] => MUX2_1_4BIT:inst1.S
+I[3] => MUX2_1_4BIT:inst1.D0[3]
+I[3] => SUBTRACT:inst.B[3]
+
+
+|canbac2|ABSOLUTE:inst|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|canbac2|ABSOLUTE:inst|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst|SUBTRACT:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|ABSOLUTE:inst|SUBTRACT:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst|SUBTRACT:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst|SUBTRACT:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst|SUBTRACT:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst1
+f[0] <= MUX2_1_4BIT:inst1.f[0]
+f[1] <= MUX2_1_4BIT:inst1.f[1]
+f[2] <= MUX2_1_4BIT:inst1.f[2]
+f[3] <= MUX2_1_4BIT:inst1.f[3]
+I[0] => MUX2_1_4BIT:inst1.D0[0]
+I[0] => SUBTRACT:inst.B[0]
+I[1] => MUX2_1_4BIT:inst1.D0[1]
+I[1] => SUBTRACT:inst.B[1]
+I[2] => MUX2_1_4BIT:inst1.D0[2]
+I[2] => SUBTRACT:inst.B[2]
+I[3] => MUX2_1_4BIT:inst1.S
+I[3] => MUX2_1_4BIT:inst1.D0[3]
+I[3] => SUBTRACT:inst.B[3]
+
+
+|canbac2|ABSOLUTE:inst1|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|canbac2|ABSOLUTE:inst1|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst1|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst1|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst1|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|ABSOLUTE:inst1|SUBTRACT:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|ABSOLUTE:inst1|SUBTRACT:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst1|SUBTRACT:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst1|SUBTRACT:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ABSOLUTE:inst1|SUBTRACT:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ADDER:inst5
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => FA:inst.B
+B[1] => FA:inst1.B
+B[2] => FA:inst3.B
+B[3] => FA:inst4.B
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|ADDER:inst5|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ADDER:inst5|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ADDER:inst5|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|ADDER:inst5|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|SUBTRACT:inst4
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|SUBTRACT:inst4|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|SUBTRACT:inst4|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|SUBTRACT:inst4|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|SUBTRACT:inst4|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|SHIFT_3_4BIT:inst7
+O[0] <= I[3].DB_MAX_OUTPUT_PORT_TYPE
+O[1] <= <GND>
+O[2] <= <GND>
+O[3] <= <GND>
+I[0] => ~NO_FANOUT~
+I[1] => ~NO_FANOUT~
+I[2] => ~NO_FANOUT~
+I[3] => O[0].DATAIN
+
+
+|canbac2|SHIFT_1_4BIT:inst6
+O[0] <= I[1].DB_MAX_OUTPUT_PORT_TYPE
+O[1] <= I[2].DB_MAX_OUTPUT_PORT_TYPE
+O[2] <= I[3].DB_MAX_OUTPUT_PORT_TYPE
+O[3] <= <GND>
+I[0] => ~NO_FANOUT~
+I[1] => O[0].DATAIN
+I[2] => O[1].DATAIN
+I[3] => O[2].DATAIN
+
+
+|canbac2|MIN_MAX:inst3
+f[0] <= MUX2_1_4BIT:inst1.f[0]
+f[1] <= MUX2_1_4BIT:inst1.f[1]
+f[2] <= MUX2_1_4BIT:inst1.f[2]
+f[3] <= MUX2_1_4BIT:inst1.f[3]
+A[0] => SUBTRACT:inst.A[0]
+A[0] => MUX2_1_4BIT:inst1.D0[0]
+A[1] => SUBTRACT:inst.A[1]
+A[1] => MUX2_1_4BIT:inst1.D0[1]
+A[2] => SUBTRACT:inst.A[2]
+A[2] => MUX2_1_4BIT:inst1.D0[2]
+A[3] => SUBTRACT:inst.A[3]
+A[3] => MUX2_1_4BIT:inst1.D0[3]
+B[0] => SUBTRACT:inst.B[0]
+B[0] => MUX2_1_4BIT:inst1.D1[0]
+B[1] => SUBTRACT:inst.B[1]
+B[1] => MUX2_1_4BIT:inst1.D1[1]
+B[2] => SUBTRACT:inst.B[2]
+B[2] => MUX2_1_4BIT:inst1.D1[2]
+B[3] => SUBTRACT:inst.B[3]
+B[3] => MUX2_1_4BIT:inst1.D1[3]
+MIN_MAX_CONTROL => inst2.IN1
+
+
+|canbac2|MIN_MAX:inst3|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|canbac2|MIN_MAX:inst3|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst3|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst3|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst3|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|canbac2|MIN_MAX:inst3|SUBTRACT:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|canbac2|MIN_MAX:inst3|SUBTRACT:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst3|SUBTRACT:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst3|SUBTRACT:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|canbac2|MIN_MAX:inst3|SUBTRACT:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+

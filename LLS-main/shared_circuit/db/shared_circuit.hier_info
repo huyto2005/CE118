@@ -1,0 +1,517 @@
+|shared_circuit
+RESULT[0] <= MUX4_1_4BIT:inst3.O[0]
+RESULT[1] <= MUX4_1_4BIT:inst3.O[1]
+RESULT[2] <= MUX4_1_4BIT:inst3.O[2]
+RESULT[3] <= MUX4_1_4BIT:inst3.O[3]
+C[0] => CONTROL:inst13.C[0]
+C[0] => MUX4_1_4BIT:inst3.S[0]
+C[1] => CONTROL:inst13.C[1]
+C[1] => MUX4_1_4BIT:inst3.S[1]
+A[0] => MUX2_1_4BIT:inst8.D0[0]
+A[0] => MUX2_1_4BIT:inst7.D1[0]
+A[1] => MUX2_1_4BIT:inst8.D0[1]
+A[1] => MUX2_1_4BIT:inst7.D1[1]
+A[2] => MUX2_1_4BIT:inst8.D0[2]
+A[2] => MUX2_1_4BIT:inst7.D1[2]
+A[3] => MUX2_1_4BIT:inst8.D0[3]
+A[3] => MUX2_1_4BIT:inst7.D1[3]
+B[0] => MUX2_1_4BIT:inst8.D1[0]
+B[1] => MUX2_1_4BIT:inst8.D1[1]
+B[2] => MUX2_1_4BIT:inst8.D1[2]
+B[3] => MUX2_1_4BIT:inst8.D1[3]
+
+
+|shared_circuit|MUX4_1_4BIT:inst3
+O[0] <= MUX2_1_4BIT:inst3.f[0]
+O[1] <= MUX2_1_4BIT:inst3.f[1]
+O[2] <= MUX2_1_4BIT:inst3.f[2]
+O[3] <= MUX2_1_4BIT:inst3.f[3]
+S[0] => MUX2_1_4BIT:inst.S
+S[0] => MUX2_1_4BIT:inst1.S
+S[1] => MUX2_1_4BIT:inst3.S
+D0[0] => MUX2_1_4BIT:inst.D0[0]
+D0[1] => MUX2_1_4BIT:inst.D0[1]
+D0[2] => MUX2_1_4BIT:inst.D0[2]
+D0[3] => MUX2_1_4BIT:inst.D0[3]
+D1[0] => MUX2_1_4BIT:inst.D1[0]
+D1[1] => MUX2_1_4BIT:inst.D1[1]
+D1[2] => MUX2_1_4BIT:inst.D1[2]
+D1[3] => MUX2_1_4BIT:inst.D1[3]
+D2[0] => MUX2_1_4BIT:inst1.D0[0]
+D2[1] => MUX2_1_4BIT:inst1.D0[1]
+D2[2] => MUX2_1_4BIT:inst1.D0[2]
+D2[3] => MUX2_1_4BIT:inst1.D0[3]
+D3[0] => MUX2_1_4BIT:inst1.D1[0]
+D3[1] => MUX2_1_4BIT:inst1.D1[1]
+D3[2] => MUX2_1_4BIT:inst1.D1[2]
+D3[3] => MUX2_1_4BIT:inst1.D1[3]
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst3
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst3|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst3|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst3|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst3|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst1
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst1|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst1|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX4_1_4BIT:inst3|MUX2_1_4BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst10
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX2_1_4BIT:inst10|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst10|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst10|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst10|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst8
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX2_1_4BIT:inst8|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst8|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst8|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst8|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|CONTROL:inst13
+ADD_SUB_CONTROL <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+C[0] => inst.IN0
+C[0] => inst2.IN0
+C[1] => inst1.IN1
+C[1] => inst2.IN1
+A_SEL <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+B_SEL <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|shared_circuit|ADD_SUB:inst
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+ADD_SUB_CONTROL => inst7.IN0
+ADD_SUB_CONTROL => inst5.IN0
+ADD_SUB_CONTROL => inst9.IN0
+ADD_SUB_CONTROL => FA:inst.CIN
+ADD_SUB_CONTROL => inst8.IN0
+B[0] => inst9.IN1
+B[1] => inst5.IN1
+B[2] => inst7.IN1
+B[3] => inst8.IN1
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+
+
+|shared_circuit|ADD_SUB:inst|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|shared_circuit|ADD_SUB:inst|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|shared_circuit|ADD_SUB:inst|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|shared_circuit|ADD_SUB:inst|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|shared_circuit|MUX2_1_4BIT:inst7
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX2_1_4BIT:inst7|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst7|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst7|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst7|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst11
+f[0] <= mux2:inst.f
+f[1] <= mux2:inst1.f
+f[2] <= mux2:inst3.f
+f[3] <= mux2:inst4.f
+D1[0] => mux2:inst.D1
+D1[1] => mux2:inst1.D1
+D1[2] => mux2:inst3.D1
+D1[3] => mux2:inst4.D1
+D0[0] => mux2:inst.D0
+D0[1] => mux2:inst1.D0
+D0[2] => mux2:inst3.D0
+D0[3] => mux2:inst4.D0
+S => mux2:inst.S
+S => mux2:inst1.S
+S => mux2:inst3.S
+S => mux2:inst4.S
+
+
+|shared_circuit|MUX2_1_4BIT:inst11|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst11|mux2:inst1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst11|mux2:inst3
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|shared_circuit|MUX2_1_4BIT:inst11|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\SUS\Desktop\LLS\shared_circuit\simulation\qsim
+vshared_circuit
+Z1 !s100 VZ1h>Y;9DbZ1lCgHzWVJN0
+Z2 IgJ9a?O1>[dVf?c]hWXXLY1
+Z3 VP97kUGN<no2bGZ^0M_]N=0
+Z4 dC:\Users\SUS\Desktop\LLS\shared_circuit\simulation\qsim
+Z5 w1734871424
+Z6 8shared_circuit.vo
+Z7 Fshared_circuit.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|shared_circuit.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1734871425.040000
+Z12 !s107 shared_circuit.vo|
+!s101 -O0
+vshared_circuit_vlg_check_tst
+!i10b 1
+Z13 !s100 UE:l^Q?KBj>mEMaeSc]Wf1
+Z14 IYOT:0W1e8jNVcV8nh]K8b1
+Z15 Vz0E;j^DRF<EfjAI4AdJ?k2
+R4
+R5
+Z16 8shared_circuit.vt
+Z17 Fshared_circuit.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z18 !s108 1734871425.098000
+Z19 !s107 shared_circuit.vt|
+Z20 !s90 -work|work|shared_circuit.vt|
+!s101 -O0
+R10
+vshared_circuit_vlg_sample_tst
+!i10b 1
+Z21 !s100 zNa_Qb:a^gAIP?ZmUJiX?0
+Z22 IHe6I58i]:_d7b8O1^94Oa2
+Z23 V``nb?6T_0?1U5;Qizn5;^3
+R4
+R5
+R16
+R17
+L0 29
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10
+vshared_circuit_vlg_vec_tst
+!i10b 1
+Z24 !s100 KIbgbBVBh[n>e?OI_@^gU2
+Z25 If::O5bbM:Bhdz5eWoQ?Wo2
+Z26 VW5:@?IkR5@9[QjEnnagIV2
+R4
+R5
+R16
+R17
+Z27 L0 209
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10

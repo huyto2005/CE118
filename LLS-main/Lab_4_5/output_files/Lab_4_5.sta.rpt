@@ -1,0 +1,1439 @@
+TimeQuest Timing Analyzer report for Lab_4_5
+Tue Dec 03 09:07:47 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'CLK'
+ 12. Slow Model Hold: 'CLK'
+ 13. Slow Model Recovery: 'CLK'
+ 14. Slow Model Removal: 'CLK'
+ 15. Slow Model Minimum Pulse Width: 'CLK'
+ 16. Setup Times
+ 17. Hold Times
+ 18. Clock to Output Times
+ 19. Minimum Clock to Output Times
+ 20. Fast Model Setup Summary
+ 21. Fast Model Hold Summary
+ 22. Fast Model Recovery Summary
+ 23. Fast Model Removal Summary
+ 24. Fast Model Minimum Pulse Width Summary
+ 25. Fast Model Setup: 'CLK'
+ 26. Fast Model Hold: 'CLK'
+ 27. Fast Model Recovery: 'CLK'
+ 28. Fast Model Removal: 'CLK'
+ 29. Fast Model Minimum Pulse Width: 'CLK'
+ 30. Setup Times
+ 31. Hold Times
+ 32. Clock to Output Times
+ 33. Minimum Clock to Output Times
+ 34. Multicorner Timing Analysis Summary
+ 35. Setup Times
+ 36. Hold Times
+ 37. Clock to Output Times
+ 38. Minimum Clock to Output Times
+ 39. Setup Transfers
+ 40. Hold Transfers
+ 41. Recovery Transfers
+ 42. Removal Transfers
+ 43. Report TCCS
+ 44. Report RSKM
+ 45. Unconstrained Paths
+ 46. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; Lab_4_5                                                           ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C35F672C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 8      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; CLK        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLK } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++--------------------------------------------------+
+; Slow Model Fmax Summary                          ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 373.97 MHz ; 373.97 MHz      ; CLK        ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++--------------------------------+
+; Slow Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK   ; -1.674 ; -27.186       ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Slow Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK   ; 0.391 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------+
+; Slow Model Recovery Summary    ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK   ; -1.135 ; -23.851       ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Slow Model Removal Summary    ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK   ; 1.461 ; 0.000         ;
++-------+-------+---------------+
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; CLK   ; -1.222 ; -27.222               ;
++-------+--------+-----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'CLK'                                                                                                                                            ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.674 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.710      ;
+; -1.489 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.526      ;
+; -1.442 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.478      ;
+; -1.383 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.419      ;
+; -1.373 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.409      ;
+; -1.371 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.407      ;
+; -1.342 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.379      ;
+; -1.300 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.336      ;
+; -1.271 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.308      ;
+; -1.245 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.281      ;
+; -1.235 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.271      ;
+; -1.229 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.265      ;
+; -1.222 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.259      ;
+; -1.204 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.239      ;
+; -1.201 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.237      ;
+; -1.200 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.237      ;
+; -1.194 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.229      ;
+; -1.184 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.221      ;
+; -1.158 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.194      ;
+; -1.143 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.179      ;
+; -1.137 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.173      ;
+; -1.133 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.169      ;
+; -1.132 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.169      ;
+; -1.130 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.166      ;
+; -1.129 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.166      ;
+; -1.127 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.163      ;
+; -1.121 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.158      ;
+; -1.102 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.138      ;
+; -1.100 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.135      ;
+; -1.090 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.125      ;
+; -1.087 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.123      ;
+; -1.081 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.118      ;
+; -1.080 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.116      ;
+; -1.079 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.115      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.067 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.103      ;
+; -1.059 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.095      ;
+; -1.058 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.095      ;
+; -1.037 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.072      ;
+; -1.036 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 2.071      ;
+; -1.022 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.059      ;
+; -1.014 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.051      ;
+; -1.002 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.039      ;
+; -0.988 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.024      ;
+; -0.987 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.024      ;
+; -0.943 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.980      ;
+; -0.934 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.971      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.918 ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.955      ;
+; -0.917 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.953      ;
+; -0.891 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.927      ;
+; -0.877 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.913      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.875 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.911      ;
+; -0.872 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.909      ;
+; -0.867 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.903      ;
+; -0.851 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.887      ;
+; -0.850 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.886      ;
+; -0.846 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.882      ;
+; -0.838 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.875      ;
+; -0.835 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.870      ;
+; -0.833 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.869      ;
+; -0.832 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.868      ;
+; -0.825 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.861      ;
+; -0.825 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.860      ;
+; -0.821 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.857      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.820 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.855      ;
+; -0.801 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.838      ;
+; -0.793 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.830      ;
+; -0.754 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.790      ;
+; -0.730 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.767      ;
+; -0.722 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.759      ;
+; -0.710 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.747      ;
+; -0.705 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.742      ;
+; -0.703 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.739      ;
+; -0.700 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.736      ;
+; -0.697 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.734      ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'CLK'                                                                                                                                            ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; CONTROL:inst1|inst                       ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.657      ;
+; 0.730 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.997      ;
+; 0.754 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.021      ;
+; 0.770 ; DATAPATH:inst|COMPARE:inst4|inst9        ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.035      ;
+; 0.774 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.039      ;
+; 0.805 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.071      ;
+; 0.806 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.072      ;
+; 0.806 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.072      ;
+; 0.806 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.072      ;
+; 0.815 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.081      ;
+; 0.835 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.101      ;
+; 0.835 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.101      ;
+; 0.843 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.109      ;
+; 0.861 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.127      ;
+; 0.977 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.243      ;
+; 0.993 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.260      ;
+; 0.995 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.261      ;
+; 0.995 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.262      ;
+; 1.018 ; CONTROL:inst1|inst1                      ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.284      ;
+; 1.022 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.288      ;
+; 1.023 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.290      ;
+; 1.035 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.300      ;
+; 1.035 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.302      ;
+; 1.038 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.303      ;
+; 1.043 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.310      ;
+; 1.044 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.309      ;
+; 1.093 ; CONTROL:inst1|inst1                      ; CONTROL:inst1|inst1                      ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.359      ;
+; 1.189 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.455      ;
+; 1.189 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.455      ;
+; 1.208 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.475      ;
+; 1.218 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.485      ;
+; 1.221 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.487      ;
+; 1.221 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.487      ;
+; 1.221 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.487      ;
+; 1.230 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.496      ;
+; 1.234 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.500      ;
+; 1.260 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.526      ;
+; 1.260 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.526      ;
+; 1.292 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.558      ;
+; 1.292 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.558      ;
+; 1.320 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.587      ;
+; 1.331 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.597      ;
+; 1.331 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.597      ;
+; 1.356 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.623      ;
+; 1.363 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.629      ;
+; 1.363 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.629      ;
+; 1.364 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.630      ;
+; 1.370 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.637      ;
+; 1.376 ; CONTROL:inst1|inst                       ; CONTROL:inst1|inst1                      ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.642      ;
+; 1.378 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.645      ;
+; 1.379 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.644      ;
+; 1.380 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.645      ;
+; 1.382 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.648      ;
+; 1.402 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.667      ;
+; 1.402 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.668      ;
+; 1.409 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.676      ;
+; 1.409 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.676      ;
+; 1.421 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.688      ;
+; 1.429 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.696      ;
+; 1.434 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.700      ;
+; 1.434 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.700      ;
+; 1.435 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.701      ;
+; 1.445 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.711      ;
+; 1.453 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.719      ;
+; 1.457 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.724      ;
+; 1.467 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.734      ;
+; 1.473 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.739      ;
+; 1.475 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.742      ;
+; 1.480 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.747      ;
+; 1.492 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.759      ;
+; 1.500 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.767      ;
+; 1.505 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.771      ;
+; 1.524 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.790      ;
+; 1.563 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.830      ;
+; 1.571 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.838      ;
+; 1.576 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.842      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.590 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.855      ;
+; 1.591 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.857      ;
+; 1.595 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.860      ;
+; 1.595 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.861      ;
+; 1.602 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.868      ;
+; 1.603 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.869      ;
+; 1.605 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 1.870      ;
+; 1.608 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.875      ;
+; 1.616 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.882      ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Recovery: 'CLK'                                                                                                                    ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node           ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -1.135 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 2.172      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.974 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 2.010      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.852 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.889      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
+; -0.691 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.727      ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Removal: 'CLK'                                                                                                                    ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node           ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.461 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.727      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.622 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.889      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.744 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 2.010      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
+; 1.905 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 2.172      ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'CLK'                                                                                     ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                   ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; CLK   ; Rise       ; CLK                                      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; CONTROL:inst1|inst                       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; CONTROL:inst1|inst                       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; CONTROL:inst1|inst1                      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; CONTROL:inst1|inst1                      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COMPARE:inst4|inst9        ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COMPARE:inst4|inst9        ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK|combout                              ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK|combout                              ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clk                   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clk                   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clkout                ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clkout                ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clkctrl|inclk[0]                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clkctrl|inclk[0]                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clkctrl|outclk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clkctrl|outclk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst1|inst1|clk                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst1|inst1|clk                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst1|inst|clk                           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst1|inst|clk                           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst15|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst15|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst1|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst1|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst2|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst2|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst4|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst4|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst|inst11|clk                     ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; I[*]      ; CLK        ; 1.305 ; 1.305 ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; 0.821 ; 0.821 ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; 0.436 ; 0.436 ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; 0.447 ; 0.447 ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; 0.183 ; 0.183 ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; 0.060 ; 0.060 ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; 0.358 ; 0.358 ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; 0.455 ; 0.455 ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; 1.305 ; 1.305 ; Rise       ; CLK             ;
+; START     ; CLK        ; 5.478 ; 5.478 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; I[*]      ; CLK        ; 0.170  ; 0.170  ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; -0.591 ; -0.591 ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; -0.206 ; -0.206 ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; -0.217 ; -0.217 ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; 0.047  ; 0.047  ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; 0.170  ; 0.170  ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; -0.128 ; -0.128 ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; -0.225 ; -0.225 ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; -1.075 ; -1.075 ; Rise       ; CLK             ;
+; START     ; CLK        ; -4.894 ; -4.894 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Clock to Output Times                                                  ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 6.525 ; 6.525 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 6.555 ; 6.555 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 6.555 ; 6.555 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 6.512 ; 6.512 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 6.288 ; 6.288 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 6.289 ; 6.289 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 6.297 ; 6.297 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 6.309 ; 6.309 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                          ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 6.525 ; 6.525 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 6.288 ; 6.288 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 6.555 ; 6.555 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 6.512 ; 6.512 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 6.288 ; 6.288 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 6.289 ; 6.289 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 6.297 ; 6.297 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 6.309 ; 6.309 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------+
+; Fast Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK   ; -0.197 ; -0.775        ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK   ; 0.215 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------+
+; Fast Model Recovery Summary    ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK   ; -0.095 ; -1.275        ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Removal Summary    ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK   ; 0.766 ; 0.000         ;
++-------+-------+---------------+
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; CLK   ; -1.222 ; -27.222               ;
++-------+--------+-----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'CLK'                                                                                                                                            ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; -0.197 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.229      ;
+; -0.110 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.142      ;
+; -0.102 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.135      ;
+; -0.101 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.133      ;
+; -0.096 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.128      ;
+; -0.061 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.093      ;
+; -0.045 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.078      ;
+; -0.043 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.075      ;
+; -0.034 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.066      ;
+; -0.031 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.064      ;
+; -0.026 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.058      ;
+; -0.025 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.056      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.023 ; CONTROL:inst1|inst1                      ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.055      ;
+; -0.016 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 1.047      ;
+; -0.010 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.043      ;
+; 0.007  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.026      ;
+; 0.009  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.023      ;
+; 0.014  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.019      ;
+; 0.015  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.017      ;
+; 0.017  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.015      ;
+; 0.022  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.010      ;
+; 0.023  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.010      ;
+; 0.024  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.008      ;
+; 0.025  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.008      ;
+; 0.026  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.027  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.006      ;
+; 0.041  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.990      ;
+; 0.042  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.990      ;
+; 0.043  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.989      ;
+; 0.044  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.988      ;
+; 0.045  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.987      ;
+; 0.049  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.050  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.981      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.053  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.979      ;
+; 0.057  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.975      ;
+; 0.060  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.973      ;
+; 0.065  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.968      ;
+; 0.066  ; CONTROL:inst1|inst1                      ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.967      ;
+; 0.068  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.963      ;
+; 0.069  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.962      ;
+; 0.079  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.953      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.079  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.952      ;
+; 0.081  ; CONTROL:inst1|inst                       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.952      ;
+; 0.092  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.940      ;
+; 0.095  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.938      ;
+; 0.114  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.919      ;
+; 0.125  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.907      ;
+; 0.127  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.905      ;
+; 0.127  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.906      ;
+; 0.128  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.904      ;
+; 0.129  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.903      ;
+; 0.130  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.903      ;
+; 0.134  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.898      ;
+; 0.134  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.899      ;
+; 0.140  ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.892      ;
+; 0.146  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.886      ;
+; 0.147  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.884      ;
+; 0.147  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.885      ;
+; 0.155  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.877      ;
+; 0.156  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; -0.001     ; 0.875      ;
+; 0.162  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.870      ;
+; 0.169  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.864      ;
+; 0.188  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.844      ;
+; 0.197  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.835      ;
+; 0.200  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.833      ;
+; 0.204  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.829      ;
+; 0.205  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.828      ;
+; 0.215  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.818      ;
+; 0.217  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.815      ;
+; 0.218  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.815      ;
+; 0.223  ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.809      ;
+; 0.223  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.809      ;
+; 0.228  ; CONTROL:inst1|inst                       ; CONTROL:inst1|inst1                      ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.804      ;
+; 0.239  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.794      ;
++--------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'CLK'                                                                                                                                            ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; CONTROL:inst1|inst                       ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.367      ;
+; 0.334 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.487      ;
+; 0.347 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.500      ;
+; 0.356 ; DATAPATH:inst|COMPARE:inst4|inst9        ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.507      ;
+; 0.359 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.511      ;
+; 0.360 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.512      ;
+; 0.361 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.513      ;
+; 0.361 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.512      ;
+; 0.361 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.513      ;
+; 0.369 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.521      ;
+; 0.369 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.521      ;
+; 0.370 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.522      ;
+; 0.375 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.527      ;
+; 0.387 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.539      ;
+; 0.440 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.592      ;
+; 0.445 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.598      ;
+; 0.449 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.601      ;
+; 0.452 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.605      ;
+; 0.455 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.607      ;
+; 0.459 ; CONTROL:inst1|inst1                      ; CONTROL:inst1|inst                       ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.611      ;
+; 0.465 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.618      ;
+; 0.466 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.619      ;
+; 0.467 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.618      ;
+; 0.473 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.626      ;
+; 0.474 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.625      ;
+; 0.476 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.627      ;
+; 0.498 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.650      ;
+; 0.499 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.651      ;
+; 0.508 ; CONTROL:inst1|inst1                      ; CONTROL:inst1|inst1                      ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.660      ;
+; 0.509 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.661      ;
+; 0.509 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.661      ;
+; 0.519 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.671      ;
+; 0.533 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.685      ;
+; 0.534 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.686      ;
+; 0.543 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.695      ;
+; 0.544 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.696      ;
+; 0.554 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.706      ;
+; 0.565 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.717      ;
+; 0.568 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.720      ;
+; 0.569 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.721      ;
+; 0.578 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.730      ;
+; 0.579 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.731      ;
+; 0.583 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.736      ;
+; 0.583 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.736      ;
+; 0.585 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.738      ;
+; 0.587 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.739      ;
+; 0.589 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.741      ;
+; 0.592 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.745      ;
+; 0.603 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.755      ;
+; 0.605 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.758      ;
+; 0.606 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.759      ;
+; 0.612 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.765      ;
+; 0.613 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.765      ;
+; 0.614 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.766      ;
+; 0.619 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.772      ;
+; 0.622 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.774      ;
+; 0.624 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.776      ;
+; 0.626 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.779      ;
+; 0.627 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.780      ;
+; 0.631 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.782      ;
+; 0.631 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.784      ;
+; 0.636 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.787      ;
+; 0.637 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.788      ;
+; 0.638 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.790      ;
+; 0.640 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.793      ;
+; 0.641 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.794      ;
+; 0.652 ; CONTROL:inst1|inst                       ; CONTROL:inst1|inst1                      ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.804      ;
+; 0.657 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.809      ;
+; 0.657 ; CONTROL:inst1|inst                       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.809      ;
+; 0.659 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.811      ;
+; 0.662 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.815      ;
+; 0.665 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.818      ;
+; 0.675 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.828      ;
+; 0.676 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.829      ;
+; 0.680 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.833      ;
+; 0.683 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.835      ;
+; 0.692 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.844      ;
+; 0.694 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.846      ;
+; 0.711 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.864      ;
+; 0.718 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.870      ;
+; 0.724 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.875      ;
+; 0.725 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COMPARE:inst4|inst9        ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.877      ;
+; 0.729 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.881      ;
+; 0.733 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; -0.001     ; 0.884      ;
+; 0.733 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.885      ;
+; 0.734 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.886      ;
+; 0.740 ; DATAPATH:inst|COMPARE:inst4|inst9        ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.892      ;
+; 0.746 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.899      ;
+; 0.746 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.898      ;
+; 0.750 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.903      ;
+; 0.751 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.903      ;
+; 0.752 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.904      ;
++-------+------------------------------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Recovery: 'CLK'                                                                                                                    ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node           ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.095 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 1.128      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; -0.030 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 1.062      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.049  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 1.000        ; 0.001      ; 0.984      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
+; 0.114  ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 1.000        ; 0.000      ; 0.918      ;
++--------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Removal: 'CLK'                                                                                                                    ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node           ; To Node                                  ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.766 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 0.918      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.831 ; CONTROL:inst1|inst1 ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 0.984      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.910 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ; CLK          ; CLK         ; 0.000        ; 0.000      ; 1.062      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
+; 0.975 ; CONTROL:inst1|inst  ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ; CLK          ; CLK         ; 0.000        ; 0.001      ; 1.128      ;
++-------+---------------------+------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'CLK'                                                                                     ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                   ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; CLK   ; Rise       ; CLK                                      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; CONTROL:inst1|inst                       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; CONTROL:inst1|inst                       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; CONTROL:inst1|inst1                      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; CONTROL:inst1|inst1                      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COMPARE:inst4|inst9        ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COMPARE:inst4|inst9        ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst2   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|COUNTER_8BIT:inst2|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst1  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst11 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst13 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst15 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst3  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst5  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst7  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst1|inst9  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst1   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst13  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst15  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst5   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst7   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; DATAPATH:inst|REGISTOR_8BIT:inst|inst9   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK|combout                              ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK|combout                              ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clk                   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clk                   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clkout                ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clk_delay_ctrl|clkout                ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clkctrl|inclk[0]                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clkctrl|inclk[0]                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; CLK~clkctrl|outclk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; CLK~clkctrl|outclk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst1|inst1|clk                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst1|inst1|clk                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst1|inst|clk                           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst1|inst|clk                           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst15|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst15|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst1|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst1|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst1|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst1|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst11|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst13|clk                    ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst2|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst2|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst3|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst5|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst7|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst2|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst2|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst4|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLK   ; Rise       ; inst|inst4|inst9|clk                     ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLK   ; Rise       ; inst|inst|inst11|clk                     ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; I[*]      ; CLK        ; 0.510  ; 0.510  ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; 0.128  ; 0.128  ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; -0.019 ; -0.019 ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; -0.011 ; -0.011 ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; -0.183 ; -0.183 ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; -0.213 ; -0.213 ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; -0.070 ; -0.070 ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; -0.021 ; -0.021 ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; 0.510  ; 0.510  ; Rise       ; CLK             ;
+; START     ; CLK        ; 2.865  ; 2.865  ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; I[*]      ; CLK        ; 0.333  ; 0.333  ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; -0.008 ; -0.008 ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; 0.139  ; 0.139  ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; 0.131  ; 0.131  ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; 0.303  ; 0.303  ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; 0.333  ; 0.333  ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; 0.190  ; 0.190  ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; 0.141  ; 0.141  ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; -0.390 ; -0.390 ; Rise       ; CLK             ;
+; START     ; CLK        ; -2.638 ; -2.638 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Clock to Output Times                                                  ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 3.684 ; 3.684 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 3.707 ; 3.707 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 3.707 ; 3.707 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 3.687 ; 3.687 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 3.589 ; 3.589 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 3.588 ; 3.588 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 3.579 ; 3.579 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 3.586 ; 3.586 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                          ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 3.684 ; 3.684 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 3.707 ; 3.707 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 3.687 ; 3.687 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 3.589 ; 3.589 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 3.588 ; 3.588 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 3.579 ; 3.579 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 3.586 ; 3.586 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -1.674  ; 0.215 ; -1.135   ; 0.766   ; -1.222              ;
+;  CLK             ; -1.674  ; 0.215 ; -1.135   ; 0.766   ; -1.222              ;
+; Design-wide TNS  ; -27.186 ; 0.0   ; -23.851  ; 0.0     ; -27.222             ;
+;  CLK             ; -27.186 ; 0.000 ; -23.851  ; 0.000   ; -27.222             ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; I[*]      ; CLK        ; 1.305 ; 1.305 ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; 0.821 ; 0.821 ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; 0.436 ; 0.436 ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; 0.447 ; 0.447 ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; 0.183 ; 0.183 ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; 0.060 ; 0.060 ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; 0.358 ; 0.358 ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; 0.455 ; 0.455 ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; 1.305 ; 1.305 ; Rise       ; CLK             ;
+; START     ; CLK        ; 5.478 ; 5.478 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; I[*]      ; CLK        ; 0.333  ; 0.333  ; Rise       ; CLK             ;
+;  I[0]     ; CLK        ; -0.008 ; -0.008 ; Rise       ; CLK             ;
+;  I[1]     ; CLK        ; 0.139  ; 0.139  ; Rise       ; CLK             ;
+;  I[2]     ; CLK        ; 0.131  ; 0.131  ; Rise       ; CLK             ;
+;  I[3]     ; CLK        ; 0.303  ; 0.303  ; Rise       ; CLK             ;
+;  I[4]     ; CLK        ; 0.333  ; 0.333  ; Rise       ; CLK             ;
+;  I[5]     ; CLK        ; 0.190  ; 0.190  ; Rise       ; CLK             ;
+;  I[6]     ; CLK        ; 0.141  ; 0.141  ; Rise       ; CLK             ;
+;  I[7]     ; CLK        ; -0.390 ; -0.390 ; Rise       ; CLK             ;
+; START     ; CLK        ; -2.638 ; -2.638 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Clock to Output Times                                                  ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 6.525 ; 6.525 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 6.555 ; 6.555 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 6.555 ; 6.555 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 6.512 ; 6.512 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 6.288 ; 6.288 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 6.289 ; 6.289 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 6.305 ; 6.305 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 6.297 ; 6.297 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 6.309 ; 6.309 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                          ;
++------------+------------+-------+-------+------------+-----------------+
+; Data Port  ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++------------+------------+-------+-------+------------+-----------------+
+; DONE       ; CLK        ; 3.684 ; 3.684 ; Rise       ; CLK             ;
+; RESULT[*]  ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[0] ; CLK        ; 3.707 ; 3.707 ; Rise       ; CLK             ;
+;  RESULT[1] ; CLK        ; 3.687 ; 3.687 ; Rise       ; CLK             ;
+;  RESULT[2] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[3] ; CLK        ; 3.570 ; 3.570 ; Rise       ; CLK             ;
+;  RESULT[4] ; CLK        ; 3.589 ; 3.589 ; Rise       ; CLK             ;
+;  RESULT[5] ; CLK        ; 3.588 ; 3.588 ; Rise       ; CLK             ;
+;  RESULT[6] ; CLK        ; 3.579 ; 3.579 ; Rise       ; CLK             ;
+;  RESULT[7] ; CLK        ; 3.586 ; 3.586 ; Rise       ; CLK             ;
++------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 176      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 176      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Recovery Transfers                                                ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 46       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Removal Transfers                                                 ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 46       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 9     ; 9    ;
+; Unconstrained Input Port Paths  ; 33    ; 33   ;
+; Unconstrained Output Ports      ; 9     ; 9    ;
+; Unconstrained Output Port Paths ; 9     ; 9    ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Tue Dec 03 09:07:47 2024
+Info: Command: quartus_sta Lab_4_5 -c Lab_4_5
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'Lab_4_5.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name CLK CLK
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -1.674
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.674       -27.186 CLK 
+Info (332146): Worst-case hold slack is 0.391
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.391         0.000 CLK 
+Info (332146): Worst-case recovery slack is -1.135
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.135       -23.851 CLK 
+Info (332146): Worst-case removal slack is 1.461
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     1.461         0.000 CLK 
+Info (332146): Worst-case minimum pulse width slack is -1.222
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.222       -27.222 CLK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -0.197
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.197        -0.775 CLK 
+Info (332146): Worst-case hold slack is 0.215
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.215         0.000 CLK 
+Info (332146): Worst-case recovery slack is -0.095
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.095        -1.275 CLK 
+Info (332146): Worst-case removal slack is 0.766
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.766         0.000 CLK 
+Info (332146): Worst-case minimum pulse width slack is -1.222
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.222       -27.222 CLK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4541 megabytes
+    Info: Processing ended: Tue Dec 03 09:07:47 2024
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

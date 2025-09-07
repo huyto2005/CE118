@@ -1,0 +1,497 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "11/02/2024 20:31:47"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    Lab_2_b
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module Lab_2_b_vlg_sample_tst(
+	CLK,
+	X,
+	sampler_tx
+);
+input  CLK;
+input  X;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(CLK or X)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module Lab_2_b_vlg_check_tst (
+	Y,
+	sampler_rx
+);
+input  Y;
+input sampler_rx;
+
+reg  Y_expected;
+
+reg  Y_prev;
+
+reg  Y_expected_prev;
+
+reg  last_Y_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:1] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 1'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	Y_prev = Y;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	Y_expected_prev = Y_expected;
+end
+
+
+
+// expected Y
+initial
+begin
+	Y_expected = 1'bX;
+end 
+// generate trigger
+always @(Y_expected or Y)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected Y = %b | ",Y_expected_prev);
+	$display("| real Y = %b | ",Y_prev);
+`endif
+	if (
+		( Y_expected_prev !== 1'bx ) && ( Y_prev !== Y_expected_prev )
+		&& ((Y_expected_prev !== last_Y_exp) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port Y :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", Y_expected_prev);
+		$display ("     Real value = %b", Y_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_Y_exp = Y_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module Lab_2_b_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg CLK;
+reg X;
+// wires                                               
+wire Y;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+Lab_2_b i1 (
+// port map - connection between master ports and signals/registers   
+	.CLK(CLK),
+	.X(X),
+	.Y(Y)
+);
+
+// CLK
+always
+begin
+	CLK = 1'b0;
+	CLK = #5000 1'b1;
+	#5000;
+end 
+
+// X
+initial
+begin
+	X = 1'b1;
+	X = #6399 1'b0;
+	X = #11400 1'b1;
+	X = #2201 1'b0;
+	X = #5184 1'b1;
+	X = #4400 1'b0;
+	X = #2130 1'b1;
+	X = #4600 1'b0;
+	X = #5400 1'b1;
+	X = #4600 1'b0;
+	X = #3686 1'b1;
+	X = #7469 1'b0;
+	X = #10400 1'b1;
+	X = #2131 1'b0;
+	X = #2728 1'b1;
+	X = #4000 1'b0;
+	X = #3272 1'b1;
+	# 746;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #2067 1'b1;
+		# 1266;
+	end
+	X = 1'b0;
+	X = #2067 1'b1;
+	X = #1190 1'b0;
+	X = #6200 1'b1;
+	X = #3800 1'b0;
+	X = #6200 1'b1;
+	X = #3131 1'b0;
+	X = #1819 1'b1;
+	X = #3400 1'b0;
+	X = #6600 1'b1;
+	X = #3400 1'b0;
+	X = #9412 1'b1;
+	X = #3000 1'b0;
+	X = #7000 1'b1;
+	X = #3000 1'b0;
+	X = #2369 1'b1;
+	X = #2712 1'b0;
+	X = #13200 1'b1;
+	X = #10416 1'b0;
+	X = #11600 1'b1;
+	X = #2072 1'b0;
+	X = #7044 1'b1;
+	X = #8800 1'b0;
+	X = #4606 1'b1;
+	# 2733;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #3933 1'b1;
+		# 2733;
+	end
+	X = 1'b0;
+	X = #4758 1'b1;
+	# 1199;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #2134 1'b1;
+		# 1199;
+	end
+	X = 1'b0;
+	X = #862 1'b1;
+	X = #3826 1'b0;
+	X = #5900 1'b1;
+	X = #4100 1'b0;
+	X = #5900 1'b1;
+	X = #274 1'b0;
+	X = #4978 1'b1;
+	X = #3700 1'b0;
+	X = #6300 1'b1;
+	X = #3700 1'b0;
+	X = #6209 1'b1;
+	X = #4900 1'b0;
+	X = #213 1'b1;
+	# 1404;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #1767 1'b1;
+		# 1566;
+	end
+	X = 1'b0;
+	X = #1767 1'b1;
+	X = #163 1'b0;
+	X = #2882 1'b1;
+	X = #3100 1'b0;
+	X = #6900 1'b1;
+	X = #3100 1'b0;
+	X = #4018 1'b1;
+	X = #1310 1'b0;
+	X = #6700 1'b1;
+	X = #3300 1'b0;
+	X = #6700 1'b1;
+	X = #1990 1'b0;
+	X = #1527 1'b1;
+	# 2933;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #3733 1'b1;
+		# 2933;
+	end
+	X = 1'b0;
+	X = #8900 1'b1;
+	X = #8000 1'b0;
+	X = #8321 1'b1;
+	X = #4300 1'b0;
+	X = #5700 1'b1;
+	X = #4300 1'b0;
+	X = #2687 1'b1;
+	X = #1760 1'b0;
+	X = #12400 1'b1;
+	X = #7803 1'b0;
+	X = #6800 1'b1;
+	X = #3200 1'b0;
+	X = #6800 1'b1;
+	X = #1237 1'b0;
+	X = #3030 1'b1;
+	# 2066;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #4600 1'b1;
+		# 2066;
+	end
+	X = 1'b0;
+	X = #1572 1'b1;
+	X = #2818 1'b0;
+	X = #6200 1'b1;
+	X = #3800 1'b0;
+	X = #6200 1'b1;
+	X = #3785 1'b0;
+	X = #6900 1'b1;
+	X = #5036 1'b0;
+	X = #10400 1'b1;
+	X = #4861 1'b0;
+	X = #694 1'b1;
+	X = #10000 1'b0;
+	X = #9988 1'b1;
+	# 2799;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #3867 1'b1;
+		# 2799;
+	end
+	X = 1'b0;
+	X = #3187 1'b1;
+	X = #3067 1'b0;
+	X = #4600 1'b1;
+	X = #5400 1'b0;
+	X = #4600 1'b1;
+	X = #2333 1'b0;
+	X = #1700 1'b1;
+	X = #4500 1'b0;
+	X = #5500 1'b1;
+	X = #4500 1'b0;
+	X = #3800 1'b1;
+	X = #3128 1'b0;
+	X = #4600 1'b1;
+	X = #5400 1'b0;
+	X = #4600 1'b1;
+	X = #9596 1'b0;
+	X = #12600 1'b1;
+	X = #76 1'b0;
+	X = #556 1'b1;
+	# 1933;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #1400 1'b1;
+		# 1933;
+	end
+	X = 1'b0;
+	X = #845 1'b1;
+	X = #2286 1'b0;
+	X = #6200 1'b1;
+	X = #3800 1'b0;
+	X = #6200 1'b1;
+	X = #1514 1'b0;
+	X = #8 1'b1;
+	X = #2550 1'b0;
+	X = #2450 1'b1;
+	X = #2550 1'b0;
+	X = #2797 1'b1;
+	# 1733;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #1600 1'b1;
+		# 1733;
+	end
+	X = 1'b0;
+	X = #1280 1'b1;
+	X = #1650 1'b0;
+	X = #3350 1'b1;
+	X = #1650 1'b0;
+	X = #4626 1'b1;
+	X = #5100 1'b0;
+	X = #3590 1'b1;
+	X = #326 1'b0;
+	X = #11800 1'b1;
+	X = #9737 1'b0;
+	X = #3933 1'b1;
+	X = #2733 1'b0;
+	X = #3933 1'b1;
+	X = #2733 1'b0;
+	X = #3933 1'b1;
+	X = #872 1'b0;
+	X = #3145 1'b1;
+	X = #8200 1'b0;
+	X = #11357 1'b1;
+	# 2266;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #4400 1'b1;
+		# 2266;
+	end
+	X = 1'b0;
+	X = #1700 1'b1;
+	X = #3388 1'b0;
+	X = #6000 1'b1;
+	X = #4000 1'b0;
+	X = #6000 1'b1;
+	X = #2035 1'b0;
+	X = #4500 1'b1;
+	X = #4571 1'b0;
+	X = #5900 1'b1;
+	X = #3606 1'b0;
+	X = #912 1'b1;
+	X = #3000 1'b0;
+	X = #7000 1'b1;
+	X = #3000 1'b0;
+	X = #9061 1'b1;
+	# 2333;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #4333 1'b1;
+		# 2333;
+	end
+	X = 1'b0;
+	X = #1793 1'b1;
+	# 2999;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #3667 1'b1;
+		# 2999;
+	end
+	X = 1'b0;
+	X = #3257 1'b1;
+	# 1366;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #1967 1'b1;
+		# 1366;
+	end
+	X = 1'b0;
+	X = #4665 1'b1;
+	X = #5400 1'b0;
+	X = #4600 1'b1;
+	X = #5400 1'b0;
+	X = #1884 1'b1;
+	X = #4543 1'b0;
+	X = #4700 1'b1;
+	X = #757 1'b0;
+	X = #665 1'b1;
+	X = #3200 1'b0;
+	X = #6208 1'b1;
+	# 1633;
+	repeat(2)
+	begin
+		X = 1'b0;
+		X = #1700 1'b1;
+		# 1633;
+	end
+	X = 1'b0;
+	X = #4662 1'b1;
+	X = #4400 1'b0;
+	X = #5600 1'b1;
+	X = #4400 1'b0;
+	X = #6669 1'b1;
+	X = #3600 1'b0;
+	X = #2297 1'b1;
+	X = #1434 1'b0;
+	X = #3400 1'b1;
+	X = #1600 1'b0;
+	X = #3400 1'b1;
+	X = #776 1'b0;
+	X = #3267 1'b1;
+	X = #3399 1'b0;
+	X = #3267 1'b1;
+	X = #3399 1'b0;
+	X = #3267 1'b1;
+end 
+
+Lab_2_b_vlg_sample_tst tb_sample (
+	.CLK(CLK),
+	.X(X),
+	.sampler_tx(sampler)
+);
+
+Lab_2_b_vlg_check_tst tb_out(
+	.Y(Y),
+	.sampler_rx(sampler)
+);
+endmodule
+

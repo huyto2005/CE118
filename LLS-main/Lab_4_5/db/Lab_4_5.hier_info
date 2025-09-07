@@ -1,0 +1,602 @@
+|Lab_4_5
+DONE <= DATAPATH:inst.DONE
+START => CONTROL:inst1.START
+CLK => CONTROL:inst1.CLK
+CLK => DATAPATH:inst.CLK
+I[0] => DATAPATH:inst.I[0]
+I[1] => DATAPATH:inst.I[1]
+I[2] => DATAPATH:inst.I[2]
+I[3] => DATAPATH:inst.I[3]
+I[4] => DATAPATH:inst.I[4]
+I[5] => DATAPATH:inst.I[5]
+I[6] => DATAPATH:inst.I[6]
+I[7] => DATAPATH:inst.I[7]
+RESULT[0] <= DATAPATH:inst.RESULT[0]
+RESULT[1] <= DATAPATH:inst.RESULT[1]
+RESULT[2] <= DATAPATH:inst.RESULT[2]
+RESULT[3] <= DATAPATH:inst.RESULT[3]
+RESULT[4] <= DATAPATH:inst.RESULT[4]
+RESULT[5] <= DATAPATH:inst.RESULT[5]
+RESULT[6] <= DATAPATH:inst.RESULT[6]
+RESULT[7] <= DATAPATH:inst.RESULT[7]
+
+
+|Lab_4_5|DATAPATH:inst
+DONE <= COMPARE:inst4.RESULT
+COMPARE => COMPARE:inst4.COMPARE
+CLK => COMPARE:inst4.CLK
+CLK => REGISTOR_8BIT:inst.CLK
+CLK => COUNTER_8BIT:inst2.CLK
+CLK => REGISTOR_8BIT:inst1.CLK
+LOAD => REGISTOR_8BIT:inst.LOAD
+CLEAR => REGISTOR_8BIT:inst.CLEAR
+CLEAR => COUNTER_8BIT:inst2.Clear
+CLEAR => REGISTOR_8BIT:inst1.CLEAR
+I[0] => REGISTOR_8BIT:inst.I[0]
+I[1] => REGISTOR_8BIT:inst.I[1]
+I[2] => REGISTOR_8BIT:inst.I[2]
+I[3] => REGISTOR_8BIT:inst.I[3]
+I[4] => REGISTOR_8BIT:inst.I[4]
+I[5] => REGISTOR_8BIT:inst.I[5]
+I[6] => REGISTOR_8BIT:inst.I[6]
+I[7] => REGISTOR_8BIT:inst.I[7]
+COUNT => COUNTER_8BIT:inst2.E
+RESULT[0] <= REGISTOR_8BIT:inst1.O[0]
+RESULT[1] <= REGISTOR_8BIT:inst1.O[1]
+RESULT[2] <= REGISTOR_8BIT:inst1.O[2]
+RESULT[3] <= REGISTOR_8BIT:inst1.O[3]
+RESULT[4] <= REGISTOR_8BIT:inst1.O[4]
+RESULT[5] <= REGISTOR_8BIT:inst1.O[5]
+RESULT[6] <= REGISTOR_8BIT:inst1.O[6]
+RESULT[7] <= REGISTOR_8BIT:inst1.O[7]
+ADD => REGISTOR_8BIT:inst1.LOAD
+
+
+|Lab_4_5|DATAPATH:inst|COMPARE:inst4
+RESULT <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst9.CLK
+A[0] => inst.IN0
+A[1] => inst1.IN0
+A[2] => inst2.IN0
+A[3] => inst3.IN0
+A[4] => inst4.IN0
+A[5] => inst5.IN0
+A[6] => inst6.IN0
+A[7] => inst7.IN0
+B[0] => inst.IN1
+B[1] => inst1.IN1
+B[2] => inst2.IN1
+B[3] => inst3.IN1
+B[4] => inst4.IN1
+B[5] => inst5.IN1
+B[6] => inst6.IN1
+B[7] => inst7.IN1
+COMPARE => mux2:inst10.S
+
+
+|Lab_4_5|DATAPATH:inst|COMPARE:inst4|mux2:inst10
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst
+O[0] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+O[1] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+O[2] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+O[3] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+O[4] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+O[5] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+O[6] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+O[7] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+CLEAR => inst1.ACLR
+CLEAR => inst3.ACLR
+CLEAR => inst5.ACLR
+CLEAR => inst7.ACLR
+CLEAR => inst9.ACLR
+CLEAR => inst11.ACLR
+CLEAR => inst13.ACLR
+CLEAR => inst15.ACLR
+CLK => inst1.CLK
+CLK => inst3.CLK
+CLK => inst5.CLK
+CLK => inst7.CLK
+CLK => inst9.CLK
+CLK => inst11.CLK
+CLK => inst13.CLK
+CLK => inst15.CLK
+I[0] => mux2:inst14.D1
+I[1] => mux2:inst12.D1
+I[2] => mux2:inst10.D1
+I[3] => mux2:inst8.D1
+I[4] => mux2:inst6.D1
+I[5] => mux2:inst4.D1
+I[6] => mux2:inst2.D1
+I[7] => mux2:inst.D1
+LOAD => mux2:inst.S
+LOAD => mux2:inst2.S
+LOAD => mux2:inst4.S
+LOAD => mux2:inst6.S
+LOAD => mux2:inst8.S
+LOAD => mux2:inst10.S
+LOAD => mux2:inst12.S
+LOAD => mux2:inst14.S
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst2
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst6
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst8
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst10
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst12
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst|mux2:inst14
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2
+OUTPUT_CARRY <= HA:inst4.CI_1
+Q[0] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Clear => inst5.ACLR
+Clear => inst2.ACLR
+Clear => inst3.ACLR
+Clear => inst7.ACLR
+Clear => inst9.ACLR
+Clear => inst11.ACLR
+Clear => inst15.ACLR
+Clear => inst13.ACLR
+CLK => inst5.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst7.CLK
+CLK => inst9.CLK
+CLK => inst11.CLK
+CLK => inst15.CLK
+CLK => inst13.CLK
+E => HA:inst12.CI
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst4
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst1
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst6
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst8
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst10
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst14
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|COUNTER_8BIT:inst2|HA:inst12
+D <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q => inst1.IN0
+Q => inst.IN0
+CI => inst1.IN1
+CI => inst.IN1
+CI_1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1
+O[0] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+O[1] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+O[2] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+O[3] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+O[4] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+O[5] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+O[6] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+O[7] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+CLEAR => inst1.ACLR
+CLEAR => inst3.ACLR
+CLEAR => inst5.ACLR
+CLEAR => inst7.ACLR
+CLEAR => inst9.ACLR
+CLEAR => inst11.ACLR
+CLEAR => inst13.ACLR
+CLEAR => inst15.ACLR
+CLK => inst1.CLK
+CLK => inst3.CLK
+CLK => inst5.CLK
+CLK => inst7.CLK
+CLK => inst9.CLK
+CLK => inst11.CLK
+CLK => inst13.CLK
+CLK => inst15.CLK
+I[0] => mux2:inst14.D1
+I[1] => mux2:inst12.D1
+I[2] => mux2:inst10.D1
+I[3] => mux2:inst8.D1
+I[4] => mux2:inst6.D1
+I[5] => mux2:inst4.D1
+I[6] => mux2:inst2.D1
+I[7] => mux2:inst.D1
+LOAD => mux2:inst.S
+LOAD => mux2:inst2.S
+LOAD => mux2:inst4.S
+LOAD => mux2:inst6.S
+LOAD => mux2:inst8.S
+LOAD => mux2:inst10.S
+LOAD => mux2:inst12.S
+LOAD => mux2:inst14.S
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst2
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst4
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst6
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst8
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst10
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst12
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|REGISTOR_8BIT:inst1|mux2:inst14
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst1.IN0
+S => inst2.IN0
+S => inst.IN1
+D1 => inst.IN0
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3
+OVERFLOW <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => FA:inst.A
+A[1] => FA:inst1.A
+A[2] => FA:inst3.A
+A[3] => FA:inst4.A
+A[4] => FA:inst2.A
+A[5] => FA:inst7.A
+A[6] => FA:inst8.A
+A[7] => FA:inst9.A
+B[0] => FA:inst.B
+B[1] => FA:inst1.B
+B[2] => FA:inst3.B
+B[3] => FA:inst4.B
+B[4] => FA:inst2.B
+B[5] => FA:inst7.B
+B[6] => FA:inst8.B
+B[7] => FA:inst9.B
+RESULT[0] <= FA:inst.SUM
+RESULT[1] <= FA:inst1.SUM
+RESULT[2] <= FA:inst3.SUM
+RESULT[3] <= FA:inst4.SUM
+RESULT[4] <= FA:inst2.SUM
+RESULT[5] <= FA:inst7.SUM
+RESULT[6] <= FA:inst8.SUM
+RESULT[7] <= FA:inst9.SUM
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst8
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst7
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst2
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst4
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst3
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst1
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|DATAPATH:inst|ADD_8BIT:inst3|FA:inst9
+COUT <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst.IN1
+B => inst6.IN2
+B => inst10.IN0
+B => inst12.IN2
+CIN => inst2.IN1
+CIN => inst3.IN1
+CIN => inst7.IN0
+CIN => inst11.IN0
+CIN => inst12.IN0
+A => inst3.IN0
+A => inst.IN0
+A => inst8.IN0
+A => inst12.IN1
+A => inst9.IN1
+SUM <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab_4_5|CONTROL:inst1
+CLEAR <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst.CLK
+CLK => inst1.CLK
+START => inst6.IN2
+START => inst10.IN0
+STOP => inst4.IN0
+STOP => inst12.IN0
+STOP => inst16.IN1
+LOAD <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+COUNT <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+ADD <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+COMPARE <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+
+

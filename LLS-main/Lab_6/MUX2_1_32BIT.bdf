@@ -1,0 +1,287 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect 208 112 376 128)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "S" (rect 5 0 12 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 208 80 376 96)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "D0[31..0]" (rect 5 0 52 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 208 96 376 112)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "D1[31..0]" (rect 5 0 52 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(output)
+	(rect 1016 128 1192 144)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "f[31..0]" (rect 90 0 126 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 648 112 792 208)
+	(text "MUX2_1_16BIT" (rect 5 0 91 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 80 25 92)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "D0[15..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "D0[15..0]" (rect 21 27 71 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "D1[15..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "D1[15..0]" (rect 21 43 71 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "S" (rect 0 0 8 14)(font "Arial" (font_size 8)))
+		(text "S" (rect 21 59 29 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 144 32)
+		(output)
+		(text "f[15..0]" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "f[15..0]" (rect 83 27 123 41)(font "Arial" (font_size 8)))
+		(line (pt 144 32)(pt 128 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 128 80))
+	)
+)
+(symbol
+	(rect 648 264 792 360)
+	(text "MUX2_1_16BIT" (rect 5 0 91 14)(font "Arial" (font_size 8)))
+	(text "inst2" (rect 8 80 31 92)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "D0[15..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "D0[15..0]" (rect 21 27 71 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "D1[15..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "D1[15..0]" (rect 21 43 71 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "S" (rect 0 0 8 14)(font "Arial" (font_size 8)))
+		(text "S" (rect 21 59 29 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 144 32)
+		(output)
+		(text "f[15..0]" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "f[15..0]" (rect 83 27 123 41)(font "Arial" (font_size 8)))
+		(line (pt 144 32)(pt 128 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 128 80))
+	)
+)
+(connector
+	(pt 376 120)
+	(pt 424 120)
+)
+(connector
+	(pt 648 328)
+	(pt 424 328)
+)
+(connector
+	(pt 504 144)
+	(pt 648 144)
+	(bus)
+)
+(connector
+	(pt 648 312)
+	(pt 464 312)
+	(bus)
+)
+(connector
+	(pt 648 160)
+	(pt 456 160)
+	(bus)
+)
+(connector
+	(pt 648 296)
+	(pt 512 296)
+	(bus)
+)
+(connector
+	(pt 376 88)
+	(pt 456 88)
+	(bus)
+)
+(connector
+	(pt 456 88)
+	(pt 464 88)
+	(bus)
+)
+(connector
+	(pt 376 104)
+	(pt 504 104)
+	(bus)
+)
+(connector
+	(pt 504 104)
+	(pt 512 104)
+	(bus)
+)
+(connector
+	(pt 792 144)
+	(pt 808 144)
+	(bus)
+)
+(connector
+	(pt 808 144)
+	(pt 808 216)
+	(bus)
+)
+(connector
+	(pt 848 216)
+	(pt 808 216)
+	(bus)
+)
+(connector
+	(pt 792 296)
+	(pt 856 296)
+	(bus)
+)
+(connector
+	(pt 848 136)
+	(pt 856 136)
+	(bus)
+)
+(connector
+	(pt 856 136)
+	(pt 1016 136)
+	(bus)
+)
+(connector
+	(pt 648 176)
+	(pt 424 176)
+)
+(connector
+	(pt 424 120)
+	(pt 424 176)
+)
+(connector
+	(pt 424 176)
+	(pt 424 328)
+)
+(connector
+	(text "D0[15..0]" (rect 440 111 452 157)(font "Arial" )(vertical))
+	(pt 456 160)
+	(pt 456 88)
+	(bus)
+)
+(connector
+	(text "D1[15..0]" (rect 488 111 500 157)(font "Arial" )(vertical))
+	(pt 504 104)
+	(pt 504 144)
+	(bus)
+)
+(connector
+	(text "D0[31..16]" (rect 448 263 460 314)(font "Arial" )(vertical))
+	(pt 464 312)
+	(pt 464 88)
+	(bus)
+)
+(connector
+	(text "D1[31..16]" (rect 496 279 508 330)(font "Arial" )(vertical))
+	(pt 512 296)
+	(pt 512 104)
+	(bus)
+)
+(connector
+	(text "f[31..16]" (rect 840 271 852 313)(font "Arial" )(vertical))
+	(pt 856 136)
+	(pt 856 296)
+	(bus)
+)
+(connector
+	(text "f[15..0]" (rect 832 191 844 227)(font "Arial" )(vertical))
+	(pt 848 216)
+	(pt 848 136)
+	(bus)
+)
+(junction (pt 424 176))
+(junction (pt 456 88))
+(junction (pt 504 104))
+(junction (pt 856 136))
